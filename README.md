@@ -23,7 +23,7 @@ Building reliable backend systems with a focus on
 
 ---
 
-## `$ whoami`
+## `$ who am i`
 
 ```text
 Role        Senior Software Engineer
